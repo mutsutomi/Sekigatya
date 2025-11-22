@@ -1,0 +1,5 @@
+# CSV files
+*.csv
+
+# JSON files
+*.json
